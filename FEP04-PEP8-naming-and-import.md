@@ -34,27 +34,27 @@ But let's duplicate those:
 
 Imports
 
-> I100: Your import statements are in the wrong order.
-> I101: The names in your from import are in the wrong order.
-> I201: Missing newline between import groups.
-> I202: Additional newline in a group of imports.
+> - I100: Your import statements are in the wrong order.
+> - I101: The names in your from import are in the wrong order.
+> - I201: Missing newline between import groups.
+> - I202: Additional newline in a group of imports.
 
 Naming
 
-> N801 | class names should use CapWords convention
-> N802 | function name should be lowercase
-> N803 | argument name should be lowercase
-> N804 | first argument of a classmethod should be named ‘cls’
-> N805 | first argument of a method should be named ‘self’
-> N806 | variable in function should be lowercase
-> N807 | function name should not start and end with ‘__’
-> N811 | constant imported as non constant
-> N812 | lowercase imported as non lowercase
-> N813 | camelcase imported as lowercase
-> N814 | camelcase imported as constant
-> N815 | mixedCase variable in class scope
-> N816 | mixedCase variable in global scope
-> N817 | camelcase imported as acronym
+> - N801 | class names should use CapWords convention
+> - N802 | function name should be lowercase
+> - N803 | argument name should be lowercase
+> - N804 | first argument of a classmethod should be named ‘cls’
+> - N805 | first argument of a method should be named ‘self’
+> - N806 | variable in function should be lowercase
+> - N807 | function name should not start and end with ‘__’
+> - N811 | constant imported as non constant
+> - N812 | lowercase imported as non lowercase
+> - N813 | camelcase imported as lowercase
+> - N814 | camelcase imported as constant
+> - N815 | mixedCase variable in class scope
+> - N816 | mixedCase variable in global scope
+> - N817 | camelcase imported as acronym
 
 ## Rationale
 
