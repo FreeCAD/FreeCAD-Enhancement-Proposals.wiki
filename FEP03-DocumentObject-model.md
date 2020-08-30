@@ -22,7 +22,7 @@ Being interested in CI to improve overall quality and frustrated with a lot of s
 
 Among static analysis tools the most advanced ones are [pyright](https://github.com/microsoft/pyright) and [mypy](https://github.com/python/mypy). Pyright is used in the Microsoft's Python extension for VSCode ([read the article](https://devblogs.microsoft.com/python/announcing-pylance-fast-feature-rich-language-support-for-python-in-visual-studio-code/)) and mypy is used for CI scripting, to catch bugs before they're merged.
 
-While trying to integrate it ([see PR](https://github.com/FreeCAD/FreeCAD/pull/3772)) I soon found that the DocumentObject class which is a return type of a `FreeCAD.ActiveDocument.addObject` method has a type system which is not exposed to static analysis tools. In fact, it is completely hidden from any sort of static analysis. The type on an object can only be inferred in runtime.
+While trying to integrate mypy ([see PR](https://github.com/FreeCAD/FreeCAD/pull/3772)) I soon found that the DocumentObject class which is a return type of a `FreeCAD.ActiveDocument.addObject` method has a type system which is not exposed to static analysis tools. In fact, it is completely hidden from any sort of static analysis. The type on an object can only be inferred at runtime.
 
 ### Part 2
 
